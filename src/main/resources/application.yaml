@@ -1,0 +1,24 @@
+spring:
+     application:
+          name: APS
+     datasource:
+          username: root
+          url: jdbc:mysql://localhost:3306/aps
+          password: majshs_aps
+
+     jpa:
+          show-sql: true
+          hibernate.ddl-auto: update
+
+seeder:
+     fullName: admin
+     password: Pass@123
+     role: ROLE_ADMIN
+     username: admin
+
+server:
+  port: 3000
+
+jwt:
+     secretKey: aps1992811@3#$!122spaasmorri11202928899016)22({[]BB222hg
+     expiration: 360000
